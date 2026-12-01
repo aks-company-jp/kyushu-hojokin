@@ -6,48 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:九州 補助金・支援情報ダイジェスト 締切
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
-UID:a0WJ200000CDYfxMAH@kyushu-hojokin
-DTSTAMP:20261117T161051Z
-DTSTART:20261130T073000Z
-DTEND:20261130T080000Z
-SUMMARY:【締切】古賀市中小企業等向け太陽光発電設備導
- 入補助金
-URL:https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYfxMAH
-DESCRIPTION:受付締切（日本時間）：2026-11-30 17:00\n公式ペ
- ージ：https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYfxMAH\n出
- 典：J グランツ。AKS COMPANYが整理したもので、国・自治
- 体が保証するものではありません。申請前に必ず公式
- ページと公募要領をご確認ください。
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:締切3日前：古賀市中小企業等向け太陽光発電
- 設備導入補助金
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:a0WJ200000CDe6YMAT@kyushu-hojokin
-DTSTAMP:20261117T161051Z
-DTSTART:20261130T142900Z
-DTEND:20261130T145900Z
-SUMMARY:【締切】【熊本】令和8年度中小企業最低賃金引
- 上げ支援対策費補助金(業務改善助成金)
-URL:https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDe6YMAT
-DESCRIPTION:受付締切（日本時間）：2026-11-30 23:59\n公式ペ
- ージ：https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDe6YMAT\n出
- 典：J グランツ。AKS COMPANYが整理したもので、国・自治
- 体が保証するものではありません。申請前に必ず公式
- ページと公募要領をご確認ください。
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:締切3日前：【熊本】令和８年度中小企業最低
- 賃金引上げ支援対策費補助金（業務改善助成金）
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:a0WfQ000003tCA5UAM@kyushu-hojokin
-DTSTAMP:20261117T161051Z
+DTSTAMP:20261201T152619Z
 DTSTART:20261215T073000Z
 DTEND:20261215T080000Z
 SUMMARY:【締切】小規模事業者持続化補助金<一般型 災害
@@ -68,7 +28,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a0WfQ000003iibVUAQ@kyushu-hojokin
-DTSTAMP:20261117T161051Z
+DTSTAMP:20261201T152619Z
 DTSTART:20261215T073000Z
 DTEND:20261215T080000Z
 SUMMARY:【締切】小規模事業者持続化補助金<一般型 災害
@@ -89,7 +49,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a0WJ200000CDddZMAT@kyushu-hojokin
-DTSTAMP:20261117T161051Z
+DTSTAMP:20261201T152619Z
 DTSTART:20261225T013000Z
 DTEND:20261225T020000Z
 SUMMARY:【締切】【福岡県宗像市】令和8年度 食のまち宗
@@ -109,7 +69,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a0WJ200000CDddaMAD@kyushu-hojokin
-DTSTAMP:20261117T161051Z
+DTSTAMP:20261201T152619Z
 DTSTART:20261225T013000Z
 DTEND:20261225T020000Z
 SUMMARY:【締切】【福岡県宗像市】令和8年度 宗像市創業
@@ -129,7 +89,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a0WJ200000CDddbMAD@kyushu-hojokin
-DTSTAMP:20261117T161051Z
+DTSTAMP:20261201T152619Z
 DTSTART:20261225T013000Z
 DTEND:20261225T020000Z
 SUMMARY:【締切】【福岡県宗像市】令和8年度 宗像市がん
@@ -149,7 +109,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a0WJ200000CDbPLMA1@kyushu-hojokin
-DTSTAMP:20261117T161051Z
+DTSTAMP:20261201T152619Z
 DTSTART:20261228T073000Z
 DTEND:20261228T080000Z
 SUMMARY:【締切】【久留米市】中小企業先端設備等導入支
@@ -169,7 +129,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a0WJ200000CDYTvMAP@kyushu-hojokin
-DTSTAMP:20261117T161051Z
+DTSTAMP:20261201T152619Z
 DTSTART:20261228T074500Z
 DTEND:20261228T081500Z
 SUMMARY:【締切】【久留米市】久留米市キッチンカー導入
@@ -189,7 +149,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a0WJ200000CDbpCMAT@kyushu-hojokin
-DTSTAMP:20261117T161051Z
+DTSTAMP:20261201T152619Z
 DTSTART:20261228T074500Z
 DTEND:20261228T081500Z
 SUMMARY:【締切】【久留米市】久留米市小規模事業者デジ
@@ -209,7 +169,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a0WJ200000CDYZ7MAP@kyushu-hojokin
-DTSTAMP:20261117T161051Z
+DTSTAMP:20261201T152619Z
 DTSTART:20261228T143000Z
 DTEND:20261228T150000Z
 SUMMARY:【締切】【久留米市】中小企業止水板等設置事業
@@ -229,7 +189,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a0WJ200000CDVn4MAH@kyushu-hojokin
-DTSTAMP:20261117T161051Z
+DTSTAMP:20261201T152619Z
 DTSTART:20270129T070000Z
 DTEND:20270129T073000Z
 SUMMARY:【締切】【畜産事業者向け】都城市農業資材等価
@@ -249,7 +209,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a0WJ200000CDVn9MAH@kyushu-hojokin
-DTSTAMP:20261117T161051Z
+DTSTAMP:20261201T152619Z
 DTSTART:20270129T070000Z
 DTEND:20270129T073000Z
 SUMMARY:【締切】【農産園芸課向け】都城市農業資材等価
@@ -268,8 +228,28 @@ DESCRIPTION:締切3日前：【農産園芸課向け】都城市農業資
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:a0WfQ000004HZ0fUAG@kyushu-hojokin
+DTSTAMP:20261201T152619Z
+DTSTART:20270131T143000Z
+DTEND:20270131T150000Z
+SUMMARY:【締切】都城市中小企業退職金等共済加入促進事
+ 業補助金(令和8年度)
+URL:https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004HZ0fUAG
+DESCRIPTION:受付締切（日本時間）：2027-02-01 00:00\n公式ペ
+ ージ：https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004HZ0fUAG\n出
+ 典：J グランツ。AKS COMPANYが整理したもので、国・自治
+ 体が保証するものではありません。申請前に必ず公式
+ ページと公募要領をご確認ください。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:締切3日前：都城市中小企業退職金等共済加入
+ 促進事業補助金（令和８年度）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:a0WJ200000CDXk9MAH@kyushu-hojokin
-DTSTAMP:20261117T161051Z
+DTSTAMP:20261201T152619Z
 DTSTART:20270228T074500Z
 DTEND:20270228T081500Z
 SUMMARY:【締切】【飯塚市】令和8年度外国人材受入環境
@@ -289,7 +269,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a0WJ200000CDXk8MAH@kyushu-hojokin
-DTSTAMP:20261117T161051Z
+DTSTAMP:20261201T152619Z
 DTSTART:20270331T002500Z
 DTEND:20270331T005500Z
 SUMMARY:【締切】【飯塚市】令和8年度海外展開支援事業
@@ -309,7 +289,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a0WJ200000CDYfwMAH@kyushu-hojokin
-DTSTAMP:20261117T161051Z
+DTSTAMP:20261201T152619Z
 DTSTART:20270331T073000Z
 DTEND:20270331T080000Z
 SUMMARY:【締切】古賀市温室効果ガス排出量可視化システ
@@ -329,7 +309,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a0WJ200000CDeTAMA1@kyushu-hojokin
-DTSTAMP:20261117T161051Z
+DTSTAMP:20261201T152619Z
 DTSTART:20270331T073000Z
 DTEND:20270331T080000Z
 SUMMARY:【締切】小郡市企業立地優遇制度
@@ -347,7 +327,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a0WJ200000CDYCnMAP@kyushu-hojokin
-DTSTAMP:20261117T161051Z
+DTSTAMP:20261201T152619Z
 DTSTART:20270331T142900Z
 DTEND:20270331T145900Z
 SUMMARY:【締切】【福岡市】グリーンビル促進事業(都心
@@ -366,112 +346,54 @@ DESCRIPTION:締切3日前：【福岡市】グリーンビル促進事業
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:a0WJ200000CDXkJMAX@kyushu-hojokin
-DTSTAMP:20261117T161051Z
-DTSTART:20261120T023000Z
-DTEND:20261120T030000Z
-SUMMARY:【締切】「グリーンイノベーション基金事業/次
- 世代型地熱技術の開発」の公募
-URL:https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXkJMAX
-DESCRIPTION:受付締切（日本時間）：2026-11-20 12:00\n公式ペ
- ージ：https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXkJMAX\n出
+UID:a0WJ200000CDbyjMAD@kyushu-hojokin
+DTSTAMP:20261201T152619Z
+DTSTART:20261203T023000Z
+DTEND:20261203T030000Z
+SUMMARY:【締切】令和8年度ゼロエミッション船等の導入
+ 支援事業
+URL:https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDbyjMAD
+DESCRIPTION:受付締切（日本時間）：2026-12-03 12:00\n公式ペ
+ ージ：https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDbyjMAD\n出
  典：J グランツ。AKS COMPANYが整理したもので、国・自治
  体が保証するものではありません。申請前に必ず公式
  ページと公募要領をご確認ください。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:締切3日前：「グリーンイノベーション基金事
- 業／次世代型地熱技術の開発」の公募
+DESCRIPTION:締切3日前：令和８年度ゼロエミッション船等
+ の導入支援事業
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:a0WJ200000CDd3OMAT@kyushu-hojokin
-DTSTAMP:20261117T161051Z
-DTSTART:20261120T073000Z
-DTEND:20261120T080000Z
-SUMMARY:【締切】令和7年度(補正予算)地域脱炭素実現に向
- けた具体的施策実装支援事業(四次公募)
-URL:https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDd3OMAT
-DESCRIPTION:受付締切（日本時間）：2026-11-20 17:00\n公式ペ
- ージ：https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDd3OMAT\n出
+UID:a0WfQ0000047V4oUAE@kyushu-hojokin
+DTSTAMP:20261201T152619Z
+DTSTART:20261203T023000Z
+DTEND:20261203T030000Z
+SUMMARY:【締切】「ナトリウムイオン電池に関する技術(
+ 特許)動向調査」の公募
+URL:https://www.jgrants-portal.go.jp/subsidy/a0WfQ0000047V4oUAE
+DESCRIPTION:受付締切（日本時間）：2026-12-03 12:00\n公式ペ
+ ージ：https://www.jgrants-portal.go.jp/subsidy/a0WfQ0000047V4oUAE\n出
  典：J グランツ。AKS COMPANYが整理したもので、国・自治
  体が保証するものではありません。申請前に必ず公式
  ページと公募要領をご確認ください。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:締切3日前：令和７年度（補正予算）地域脱炭
- 素実現に向けた具体的施策実装支援事業（四次公募）
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:a0WJ200000CDd3YMAT@kyushu-hojokin
-DTSTAMP:20261117T161051Z
-DTSTART:20261120T073000Z
-DTEND:20261120T080000Z
-SUMMARY:【締切】令和8年度地域脱炭素実現に向けた具体
- 的施策実装支援事業
-URL:https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDd3YMAT
-DESCRIPTION:受付締切（日本時間）：2026-11-20 17:00\n公式ペ
- ージ：https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDd3YMAT\n出
- 典：J グランツ。AKS COMPANYが整理したもので、国・自治
- 体が保証するものではありません。申請前に必ず公式
- ページと公募要領をご確認ください。
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:締切3日前：令和８年度地域脱炭素実現に向け
- た具体的施策実装支援事業
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:a0WfQ000003ENsfUAG@kyushu-hojokin
-DTSTAMP:20261117T161051Z
-DTSTART:20261120T142900Z
-DTEND:20261120T145900Z
-SUMMARY:【締切】【三次公募】令和8年度 天然ガス利用設
- 備による強靱性向上対策事業費補助金
-URL:https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003ENsfUAG
-DESCRIPTION:受付締切（日本時間）：2026-11-20 23:59\n公式ペ
- ージ：https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003ENsfUAG\n出
- 典：J グランツ。AKS COMPANYが整理したもので、国・自治
- 体が保証するものではありません。申請前に必ず公式
- ページと公募要領をご確認ください。
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:締切3日前：【三次公募】令和８年度　天然ガ
- ス利用設備による強靱性向上対策事業費補助金
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:a0WJ200000CDYbNMAX@kyushu-hojokin
-DTSTAMP:20261117T161051Z
-DTSTART:20261120T143000Z
-DTEND:20261120T150000Z
-SUMMARY:【締切】エイジフレンドリー補助金
-URL:https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYbNMAX
-DESCRIPTION:受付締切（日本時間）：2026-11-21 00:00\n公式ペ
- ージ：https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYbNMAX\n出
- 典：J グランツ。AKS COMPANYが整理したもので、国・自治
- 体が保証するものではありません。申請前に必ず公式
- ページと公募要領をご確認ください。
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:締切3日前：エイジフレンドリー補助金
+DESCRIPTION:締切3日前：「ナトリウムイオン電池に関する
+ 技術（特許）動向調査」の公募
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a0WJ200000CDe82MAD@kyushu-hojokin
-DTSTAMP:20261117T161051Z
-DTSTART:20261125T023000Z
-DTEND:20261125T030000Z
+DTSTAMP:20261201T152619Z
+DTSTART:20261208T023000Z
+DTEND:20261208T030000Z
 SUMMARY:【締切】「太陽光発電導入拡大等技術開発事業」
  の第3回公募
 URL:https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDe82MAD
-DESCRIPTION:受付締切（日本時間）：2026-11-25 12:00\n公式ペ
+DESCRIPTION:受付締切（日本時間）：2026-12-08 12:00\n公式ペ
  ージ：https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDe82MAD\n出
  典：J グランツ。AKS COMPANYが整理したもので、国・自治
  体が保証するものではありません。申請前に必ず公式
@@ -484,224 +406,8 @@ DESCRIPTION:締切3日前：「太陽光発電導入拡大等技術開発
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:a0WJ200000CDYDCMA5@kyushu-hojokin
-DTSTAMP:20261117T161051Z
-DTSTART:20261125T074500Z
-DTEND:20261125T081500Z
-SUMMARY:【締切】【農林水産省】中山間地域所得確保推進
- 事業
-URL:https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYDCMA5
-DESCRIPTION:受付締切（日本時間）：2026-11-25 17:15\n公式ペ
- ージ：https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYDCMA5\n出
- 典：J グランツ。AKS COMPANYが整理したもので、国・自治
- 体が保証するものではありません。申請前に必ず公式
- ページと公募要領をご確認ください。
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:締切3日前：【農林水産省】中山間地域所得確
- 保推進事業
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:a0WfQ000003CYIjUAO@kyushu-hojokin
-DTSTAMP:20261117T161051Z
-DTSTART:20261126T023000Z
-DTEND:20261126T030000Z
-SUMMARY:【締切】「ポスト5G情報通信システム基盤強化研
- 究開発事業(社会課題解決に向けた量子コンピュータ次
- 世代機開発・実証の加速)」(g12-2:部素材)の追加公募
-URL:https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003CYIjUAO
-DESCRIPTION:受付締切（日本時間）：2026-11-26 12:00\n公式ペ
- ージ：https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003CYIjUAO\n出
- 典：J グランツ。AKS COMPANYが整理したもので、国・自治
- 体が保証するものではありません。申請前に必ず公式
- ページと公募要領をご確認ください。
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:締切3日前：「ポスト5G情報通信システム基盤
- 強化研究開発事業（社会課題解決に向けた量子コンピ
- ュータ次世代機開発・実証の加速）」（g12-2：部素材
- ）の追加公募
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:a0WfQ000003myubUAA@kyushu-hojokin
-DTSTAMP:20261117T161051Z
-DTSTART:20261127T023000Z
-DTEND:20261127T030000Z
-SUMMARY:【締切】【事前着手】令和8年度排出削減が困難
- な産業におけるエネルギー・製造プロセス転換支援事
- 業(二次公募)(事業II/紙パルプ・化学・セメント)
-URL:https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003myubUAA
-DESCRIPTION:受付締切（日本時間）：2026-11-27 12:00\n公式ペ
- ージ：https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003myubUAA\n出
- 典：J グランツ。AKS COMPANYが整理したもので、国・自治
- 体が保証するものではありません。申請前に必ず公式
- ページと公募要領をご確認ください。
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:締切3日前：【事前着手】令和8年度排出削減が
- 困難な産業におけるエネルギー・製造プロセス転換支
- 援事業（二次公募）（事業Ⅱ/紙パルプ・化学・セメン
- ト）
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:a0WfQ000003mzyjUAA@kyushu-hojokin
-DTSTAMP:20261117T161051Z
-DTSTART:20261127T023000Z
-DTEND:20261127T030000Z
-SUMMARY:【締切】令和8年度排出削減が困難な産業におけ
- るエネルギー・製造プロセス転換支援事業(二次公募)(
- 事業II/紙パルプ・化学・セメント)
-URL:https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003mzyjUAA
-DESCRIPTION:受付締切（日本時間）：2026-11-27 12:00\n公式ペ
- ージ：https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003mzyjUAA\n出
- 典：J グランツ。AKS COMPANYが整理したもので、国・自治
- 体が保証するものではありません。申請前に必ず公式
- ページと公募要領をご確認ください。
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:締切3日前：令和8年度排出削減が困難な産業に
- おけるエネルギー・製造プロセス転換支援事業（二次
- 公募）（事業Ⅱ/紙パルプ・化学・セメント）
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:a0WJ200000CDY5GMAX@kyushu-hojokin
-DTSTAMP:20261117T161051Z
-DTSTART:20261127T143000Z
-DTEND:20261127T150000Z
-SUMMARY:【締切】令和7年度補正 ディマンドリスポンスの
- 拡大に向けたIoT化推進事業
-URL:https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDY5GMAX
-DESCRIPTION:受付締切（日本時間）：2026-11-28 00:00\n公式ペ
- ージ：https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDY5GMAX\n出
- 典：J グランツ。AKS COMPANYが整理したもので、国・自治
- 体が保証するものではありません。申請前に必ず公式
- ページと公募要領をご確認ください。
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:締切3日前：令和７年度補正 ディマンドリスポ
- ンスの拡大に向けたIoT化推進事業
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:a0WJ200000CDZzQMAX@kyushu-hojokin
-DTSTAMP:20261117T161051Z
-DTSTART:20261128T083000Z
-DTEND:20261128T090000Z
-SUMMARY:【締切】【令和8年度】二酸化炭素排出抑制対策
- 事業費等補助金(地域再エネ水素ステーション保守点検
- 等支援事業)
-URL:https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDZzQMAX
-DESCRIPTION:受付締切（日本時間）：2026-11-28 18:00\n公式ペ
- ージ：https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDZzQMAX\n出
- 典：J グランツ。AKS COMPANYが整理したもので、国・自治
- 体が保証するものではありません。申請前に必ず公式
- ページと公募要領をご確認ください。
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:締切3日前：【令和８年度】二酸化炭素排出抑
- 制対策事業費等補助金（地域再エネ水素ステーション
- 保守点検等支援事業）
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:a0WJ200000CDa1gMAD@kyushu-hojokin
-DTSTAMP:20261117T161051Z
-DTSTART:20261130T023000Z
-DTEND:20261130T030000Z
-SUMMARY:【締切】令和8年度二酸化炭素排出抑制対策事業
- 費等補助金(運輸部門等の脱炭素化に向けた先進的シス
- テム社会実装促進事業のうち、農業機械の電動化促進
- 事業)
-URL:https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDa1gMAD
-DESCRIPTION:受付締切（日本時間）：2026-11-30 12:00\n公式ペ
- ージ：https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDa1gMAD\n出
- 典：J グランツ。AKS COMPANYが整理したもので、国・自治
- 体が保証するものではありません。申請前に必ず公式
- ページと公募要領をご確認ください。
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:締切3日前：令和８年度二酸化炭素排出抑制対
- 策事業費等補助金（運輸部門等の脱炭素化に向けた先
- 進的システム社会実装促進事業のうち、農業機械の電
- 動化促進事業）
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:a0WJ200000CDYEGMA5@kyushu-hojokin
-DTSTAMP:20261117T161051Z
-DTSTART:20261130T073000Z
-DTEND:20261130T080000Z
-SUMMARY:【締切】【令和8年度】働き方改革推進支援助成
- 金
-URL:https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYEGMA5
-DESCRIPTION:受付締切（日本時間）：2026-11-30 17:00\n公式ペ
- ージ：https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYEGMA5\n出
- 典：J グランツ。AKS COMPANYが整理したもので、国・自治
- 体が保証するものではありません。申請前に必ず公式
- ページと公募要領をご確認ください。
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:締切3日前：【令和８年度】働き方改革推進支
- 援助成金
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:a0WJ200000CDXyuMAH@kyushu-hojokin
-DTSTAMP:20261117T161051Z
-DTSTART:20261130T080000Z
-DTEND:20261130T083000Z
-SUMMARY:【締切】令和8年度 資源循環分野の脱炭素化促進
- 事業
-URL:https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXyuMAH
-DESCRIPTION:受付締切（日本時間）：2026-11-30 17:30\n公式ペ
- ージ：https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXyuMAH\n出
- 典：J グランツ。AKS COMPANYが整理したもので、国・自治
- 体が保証するものではありません。申請前に必ず公式
- ページと公募要領をご確認ください。
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:締切3日前：令和8年度　資源循環分野の脱炭素
- 化促進事業
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:a0WfQ000003qLZhUAM@kyushu-hojokin
-DTSTAMP:20261117T161051Z
-DTSTART:20261216T023000Z
-DTEND:20261216T030000Z
-SUMMARY:【締切】「ポスト5G情報通信システム基盤強化研
- 究開発事業/記録レス介護実現のための介護特化モデル
- 等に関する研究開発(委託)」の公募
-URL:https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003qLZhUAM
-DESCRIPTION:受付締切（日本時間）：2026-12-16 12:00\n公式ペ
- ージ：https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003qLZhUAM\n出
- 典：J グランツ。AKS COMPANYが整理したもので、国・自治
- 体が保証するものではありません。申請前に必ず公式
- ページと公募要領をご確認ください。
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:締切3日前：「ポスト５Ｇ情報通信システム基
- 盤強化研究開発事業／記録レス介護実現のための介護
- 特化モデル等に関する研究開発（委託）」の公募
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:a0WfQ0000049swXUAQ@kyushu-hojokin
-DTSTAMP:20261117T161051Z
+DTSTAMP:20261201T152619Z
 DTSTART:20261211T023000Z
 DTEND:20261211T030000Z
 SUMMARY:【締切】令和7年度補正「次世代革新炉の開発・
@@ -722,8 +428,109 @@ DESCRIPTION:締切3日前：令和７年度補正「次世代革新炉の
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:a0WfQ000003znYLUAY@kyushu-hojokin
+DTSTAMP:20261201T152619Z
+DTSTART:20261211T023000Z
+DTEND:20261211T030000Z
+SUMMARY:【締切】令和8年度排出削減が困難な産業におけ
+ るエネルギー・製造プロセス転換支援事業(事業I/鉄鋼)
+URL:https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003znYLUAY
+DESCRIPTION:受付締切（日本時間）：2026-12-11 12:00\n公式ペ
+ ージ：https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003znYLUAY\n出
+ 典：J グランツ。AKS COMPANYが整理したもので、国・自治
+ 体が保証するものではありません。申請前に必ず公式
+ ページと公募要領をご確認ください。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:締切3日前：令和8年度排出削減が困難な産業に
+ おけるエネルギー・製造プロセス転換支援事業（事業
+ Ⅰ/鉄鋼）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a0WfQ000003zgNCUAY@kyushu-hojokin
+DTSTAMP:20261201T152619Z
+DTSTART:20261211T023000Z
+DTEND:20261211T030000Z
+SUMMARY:【締切】【事前着手】令和8年度排出削減が困難
+ な産業におけるエネルギー・製造プロセス転換支援事
+ 業(事業I/鉄鋼)
+URL:https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003zgNCUAY
+DESCRIPTION:受付締切（日本時間）：2026-12-11 12:00\n公式ペ
+ ージ：https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003zgNCUAY\n出
+ 典：J グランツ。AKS COMPANYが整理したもので、国・自治
+ 体が保証するものではありません。申請前に必ず公式
+ ページと公募要領をご確認ください。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:締切3日前：【事前着手】令和8年度排出削減が
+ 困難な産業におけるエネルギー・製造プロセス転換支
+ 援事業（事業Ⅰ/鉄鋼）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a0WfQ000003dVevUAE@kyushu-hojokin
+DTSTAMP:20261201T152619Z
+DTSTART:20261214T023000Z
+DTEND:20261214T030000Z
+SUMMARY:【締切】GX地域共創補助金2026
+URL:https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003dVevUAE
+DESCRIPTION:受付締切（日本時間）：2026-12-14 12:00\n公式ペ
+ ージ：https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003dVevUAE\n出
+ 典：J グランツ。AKS COMPANYが整理したもので、国・自治
+ 体が保証するものではありません。申請前に必ず公式
+ ページと公募要領をご確認ください。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:締切3日前：GX地域共創補助金2026
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a0WJ200000CDXmVMAX@kyushu-hojokin
+DTSTAMP:20261201T152619Z
+DTSTART:20261214T073000Z
+DTEND:20261214T080000Z
+SUMMARY:【締切】【令和8年度】INPIT外国出願補助金(中間
+ 手続補助)
+URL:https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXmVMAX
+DESCRIPTION:受付締切（日本時間）：2026-12-14 17:00\n公式ペ
+ ージ：https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXmVMAX\n出
+ 典：J グランツ。AKS COMPANYが整理したもので、国・自治
+ 体が保証するものではありません。申請前に必ず公式
+ ページと公募要領をご確認ください。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:締切3日前：【令和８年度】INPIT外国出願補助
+ 金（中間手続補助）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a0WfQ000003kEuHUAU@kyushu-hojokin
+DTSTAMP:20261201T152619Z
+DTSTART:20261215T073000Z
+DTEND:20261215T080000Z
+SUMMARY:【締切】小規模事業者持続化補助金<創業型> 第4
+ 回受付締切
+URL:https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003kEuHUAU
+DESCRIPTION:受付締切（日本時間）：2026-12-15 17:00\n公式ペ
+ ージ：https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003kEuHUAU\n出
+ 典：J グランツ。AKS COMPANYが整理したもので、国・自治
+ 体が保証するものではありません。申請前に必ず公式
+ ページと公募要領をご確認ください。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:締切3日前：小規模事業者持続化補助金＜創業
+ 型＞ 第４回受付締切
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:a0WfQ000003lu8IUAQ@kyushu-hojokin
-DTSTAMP:20261117T161051Z
+DTSTAMP:20261201T152619Z
 DTSTART:20261215T073000Z
 DTEND:20261215T080000Z
 SUMMARY:【締切】【令和8年度】二酸化炭素排出抑制対策
@@ -744,8 +551,50 @@ DESCRIPTION:締切3日前：【令和８年度】二酸化炭素排出抑
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:a0WfQ000003xRGzUAM@kyushu-hojokin
+DTSTAMP:20261201T152619Z
+DTSTART:20261221T073000Z
+DTEND:20261221T080000Z
+SUMMARY:【締切】【令和9年度・第1回】INPIT外国出願補助
+ 金
+URL:https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003xRGzUAM
+DESCRIPTION:受付締切（日本時間）：2026-12-21 17:00\n公式ペ
+ ージ：https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003xRGzUAM\n出
+ 典：J グランツ。AKS COMPANYが整理したもので、国・自治
+ 体が保証するものではありません。申請前に必ず公式
+ ページと公募要領をご確認ください。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:締切3日前：【令和９年度・第１回】INPIT外国
+ 出願補助金
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a0WfQ000003qLZhUAM@kyushu-hojokin
+DTSTAMP:20261201T152619Z
+DTSTART:20261216T023000Z
+DTEND:20261216T030000Z
+SUMMARY:【締切】「ポスト5G情報通信システム基盤強化研
+ 究開発事業/記録レス介護実現のための介護特化モデル
+ 等に関する研究開発(委託)」の公募
+URL:https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003qLZhUAM
+DESCRIPTION:受付締切（日本時間）：2026-12-16 12:00\n公式ペ
+ ージ：https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003qLZhUAM\n出
+ 典：J グランツ。AKS COMPANYが整理したもので、国・自治
+ 体が保証するものではありません。申請前に必ず公式
+ ページと公募要領をご確認ください。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:締切3日前：「ポスト５Ｇ情報通信システム基
+ 盤強化研究開発事業／記録レス介護実現のための介護
+ 特化モデル等に関する研究開発（委託）」の公募
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:a0WJ200000CDeC1MAL@kyushu-hojokin
-DTSTAMP:20261117T161051Z
+DTSTAMP:20261201T152619Z
 DTSTART:20270120T023000Z
 DTEND:20270120T030000Z
 SUMMARY:【締切】2026年度「ディープテック・スタートア
@@ -765,7 +614,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a0WfQ000003cAFxUAM@kyushu-hojokin
-DTSTAMP:20261117T161051Z
+DTSTAMP:20261201T152619Z
 DTSTART:20261223T023000Z
 DTEND:20261223T030000Z
 SUMMARY:【締切】交通システムの省CO2 化に向けた設備整
@@ -786,28 +635,8 @@ DESCRIPTION:締切3日前：交通システムの省CO2 化に向けた設
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:a0WfQ000003aZqLUAU@kyushu-hojokin
-DTSTAMP:20261117T161051Z
-DTSTART:20261130T142900Z
-DTEND:20261130T145900Z
-SUMMARY:【締切】成田空港の次代を担う若者の奨学金返還
- 支援事業補助金
-URL:https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003aZqLUAU
-DESCRIPTION:受付締切（日本時間）：2026-11-30 23:59\n公式ペ
- ージ：https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003aZqLUAU\n出
- 典：J グランツ。AKS COMPANYが整理したもので、国・自治
- 体が保証するものではありません。申請前に必ず公式
- ページと公募要領をご確認ください。
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:締切3日前：成田空港の次代を担う若者の奨学
- 金返還支援事業補助金
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:a0WJ200000CDeRiMAL@kyushu-hojokin
-DTSTAMP:20261117T161051Z
+DTSTAMP:20261201T152619Z
 DTSTART:20270131T142900Z
 DTEND:20270131T145900Z
 SUMMARY:【締切】令和8年度_受動喫煙防止対策助成金
